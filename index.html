@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="صالون التحدي للحلاقة الرجالية في الجبيل. أناقة، عناية، واهتمام بالتفاصيل.">
+  <title>صالون التحدي | AlTahdi Barber Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#101010;--panel:#191919;--gold:#d6ad62;--gold2:#f1d49a;--white:#f7f4ed;--muted:#aaa49a;--line:rgba(214,173,98,.2)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'Cairo',sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,92%);margin:auto}
+    .topbar{border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}.topbar .container{display:flex;justify-content:space-between;gap:15px;padding:8px 0;flex-wrap:wrap}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(16,16,16,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px}.brand-mark{width:48px;height:48px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:Montserrat,sans-serif;font-weight:800;font-size:19px;transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}
+    .brand-name{font-weight:900;font-size:20px;line-height:1.25}.brand-name small{display:block;color:var(--gold);font:600 10px Montserrat,sans-serif;letter-spacing:2px;direction:ltr;text-align:right}
+    .links{display:flex;gap:27px;color:#d4d0c8;font-size:14px}.links a:hover{color:var(--gold)}.nav-actions{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border:1px solid var(--gold);border-radius:3px;font-weight:800;font-size:14px;transition:.25s;cursor:pointer}
+    .btn-gold{background:var(--gold);color:#17130d}.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}.btn-outline{color:var(--gold)}.btn-outline:hover{background:var(--gold);color:#17130d}
+    .hero{min-height:650px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;padding:70px 0 85px;position:relative}
+    .hero:before{content:"";position:absolute;inset:0 45% 0 0;background:radial-gradient(ellipse at center,rgba(214,173,98,.10),transparent 65%);pointer-events:none}
+    .eyebrow{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.2;margin:16px 0;font-weight:900}.hero h1 em{font-style:normal;color:var(--gold)}
+    .hero p{color:#c3beb5;max-width:520px;font-size:17px;margin:0 0 28px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-meta{display:flex;gap:28px;margin-top:42px;flex-wrap:wrap}.meta-item strong{display:block;color:var(--gold);font:800 23px Montserrat,sans-serif}.meta-item span{color:var(--muted);font-size:12px}
+    .hero-photo{height:510px;position:relative}.hero-photo img{width:100%;height:100%;object-fit:cover;filter:brightness(.78);border-radius:2px}
+    .photo-frame{position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}.photo-caption{position:absolute;bottom:22px;right:22px;background:rgba(16,16,16,.88);padding:12px 18px;border-right:3px solid var(--gold)}
+    section{padding:88px 0}.section-head{text-align:center;margin-bottom:42px}.section-head .eyebrow{display:block}.section-head h2{font-size:35px;margin:8px 0 4px}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:var(--panel);padding:28px;border:1px solid #2b2925;transition:.25s}.service:hover{border-color:var(--gold);transform:translateY(-5px)}.service-icon{font-size:28px;color:var(--gold)}.service h3{margin:10px 0 4px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .gallery{background:#151515}.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px}.gallery-grid img{width:100%;height:100%;object-fit:cover;filter:brightness(.82);transition:.35s}.gallery-grid img:hover{filter:brightness(1);transform:scale(1.015)}.gallery-grid .tall{grid-row:span 2}
+    .review-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.rating-card{background:linear-gradient(135deg,#211d16,#171717);border:1px solid var(--line);padding:35px;text-align:center}.rating-number{font:800 72px Montserrat,sans-serif;color:var(--gold)}.stars{color:var(--gold);font-size:24px;letter-spacing:4px}.rating-card p{color:var(--muted);margin:5px 0}.review-copy h2{font-size:34px;line-height:1.35}.review-copy p{color:var(--muted)}
+    .contact{background:#151515}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-list{display:grid;gap:16px}.contact-item{display:flex;gap:15px;padding:17px;background:#1d1d1d;border:1px solid #2c2a26}.contact-icon{color:var(--gold);font-size:22px}.contact-item small{display:block;color:var(--muted)}.map-card{min-height:330px;background:linear-gradient(rgba(16,16,16,.35),rgba(16,16,16,.82)),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=85') center/cover;display:flex;align-items:end;padding:25px}
+    footer{padding:26px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .whatsapp{position:fixed;bottom:22px;left:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1fae61;color:white;display:grid;place-items:center;font-size:27px;box-shadow:0 8px 25px #0008}
+    .menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:7px 12px;font-size:22px}
+    @media(max-width:850px){.links{display:none;position:absolute;top:82px;right:0;left:0;background:#151515;padding:20px 5%;flex-direction:column;gap:12px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu-toggle{display:block}.nav-actions .btn-outline{display:none}.hero{grid-template-columns:1fr;padding-top:48px;gap:38px}.hero-photo{height:390px;margin:0 12px}.hero:before{inset:45% 0 0}.services{grid-template-columns:1fr 1fr}.review-wrap,.contact-grid{grid-template-columns:1fr}}
+    @media(max-width:560px){.topbar .container{justify-content:center}.topbar .container span:last-child{display:none}.nav-inner{min-height:72px}.brand-name{font-size:17px}.brand-mark{width:41px;height:41px}.hero{min-height:auto;padding:55px 0 65px}.hero h1{font-size:46px}.hero p{font-size:15px}.hero-photo{height:310px}.hero-meta{gap:18px;margin-top:30px}.meta-item strong{font-size:20px}.services{grid-template-columns:1fr}section{padding:65px 0}.section-head h2{font-size:29px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery-grid .tall{grid-row:span 2}.gallery-grid img:last-child{display:none}.rating-number{font-size:60px}.review-copy h2{font-size:29px}.whatsapp{width:52px;height:52px;bottom:15px;left:15px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>✦ الجبيل، المملكة العربية السعودية</span><span>أناقة التفاصيل تبدأ من هنا</span></div></div>
+  <header class="nav"><div class="container nav-inner">
+    <a class="brand" href="#home"><div class="brand-mark"><span>AT</span></div><div class="brand-name">صالون التحدي<small>ALTAHDI BARBER SHOP</small></div></a>
+    <nav class="links" id="navLinks"><a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#gallery">معرض الصور</a><a href="#reviews">التقييمات</a><a href="#contact">تواصل معنا</a></nav>
+    <div class="nav-actions"><a class="btn btn-outline" href="tel:0507822890">اتصل بنا</a><a class="btn btn-gold" href="https://wa.me/966507822890" target="_blank" rel="noopener">احجز موعدك</a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button></div>
+  </div></header>
+
+  <main>
+    <section class="container hero" id="home">
+      <div>
+        <div class="eyebrow">ALTAHDI · EST. STYLE</div>
+        <h1>مظهرك..<br><em>عنوان حضورك.</em></h1>
+        <p>في صالون التحدي نهتم بالتفاصيل التي تصنع الفرق. تجربة حلاقة رجالية تجمع بين الدقة، النظافة، والأناقة العصرية في قلب الجبيل.</p>
+        <div class="hero-buttons"><a class="btn btn-gold" href="https://wa.me/966507822890?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF" target="_blank" rel="noopener">احجز عبر واتساب ↗</a><a class="btn btn-outline" href="#services">اكتشف خدماتنا</a></div>
+        <div class="hero-meta"><div class="meta-item"><strong>4.8/5</strong><span>تقييم Google</span></div><div class="meta-item"><strong>5</strong><span>مراجعات العملاء</span></div><div class="meta-item"><strong>ALTAHDI</strong><span>الجبيل · السعودية</span></div></div>
+      </div>
+      <div class="hero-photo"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=90" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=90'" alt="أجواء صالون حلاقة رجالي"><div class="photo-frame"></div><div class="photo-caption"><strong>تجربة تليق بك</strong><br><small>Precision · Style · Care</small></div></div>
+    </section>
+
+    <section id="services"><div class="container"><div class="section-head"><span class="eyebrow">WHAT WE DO</span><h2>خدماتنا</h2><p>عناية متقنة ولمسة تبرز أسلوبك</p></div>
+      <div class="services">
+        <article class="service"><div class="service-icon">✂</div><h3>حلاقة شعر رجالية</h3><p>قصات كلاسيكية وعصرية بتفاصيل دقيقة تناسب إطلالتك.</p></article>
+        <article class="service"><div class="service-icon">◈</div><h3>تحديد اللحية</h3><p>ترتيب وتحديد اللحية بعناية لإطلالة متناسقة وأنيقة.</p></article>
+        <article class="service"><div class="service-icon">✦</div><h3>العناية بالمظهر</h3><p>اهتمام بالتفاصيل والنظافة الشخصية لتجربة مريحة ومميزة.</p></article>
+      </div>
+      <p style="text-align:center;color:#8f887e;font-size:12px;margin-top:18px">* يمكن تحديث أسماء الخدمات وإضافة الأسعار وفق قائمة الصالون المعتمدة.</p>
+    </div></section>
+
+    <section class="gallery" id="gallery"><div class="container"><div class="section-head"><span class="eyebrow">OUR GALLERY</span><h2>لمسات من عالم التحدي</h2><p>الأناقة في التفاصيل الصغيرة</p></div>
+      <div class="gallery-grid">
+        <img class="tall" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=90" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85'" alt="حلاقة رجالية احترافية">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=85" alt="صالون حلاقة عصري">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=90" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=85'" alt="أدوات الحلاقة">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=90" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=85'" alt="العناية بالشعر واللحية">
+      </div>
+    </div></section>
+
+    <section id="reviews"><div class="container review-wrap">
+      <div class="rating-card"><div class="rating-number">4.8</div><div class="stars">★★★★★</div><p>من 5 مراجعات على Google</p><a class="btn btn-outline" style="margin-top:15px" href="https://www.google.com/maps/search/?api=1&query=%D8%B5%D8%A7%D9%84%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%20AlTahdi%20Al%20Jubail" target="_blank" rel="noopener">عرض التقييمات على Google ↗</a></div>
+      <div class="review-copy"><span class="eyebrow">CLIENT EXPERIENCE</span><h2>ثقتكم هي <em style="color:var(--gold);font-style:normal">علامة التميز.</em></h2><p>نسعى في صالون التحدي إلى تقديم تجربة تليق بكم في كل زيارة. شاركونا رأيكم، فتقييمكم يساعدنا على التطور وتقديم الأفضل دائمًا.</p><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=%D8%B5%D8%A7%D9%84%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%20AlTahdi%20Al%20Jubail" target="_blank" rel="noopener">قيّم تجربتك</a></div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="container"><div class="section-head"><span class="eyebrow">FIND US</span><h2>نحن بانتظار زيارتك</h2><p>تواصل معنا أو تفضل بزيارتنا في الجبيل</p></div>
+      <div class="contact-grid"><div class="contact-list">
+        <a class="contact-item" href="tel:0507822890"><span class="contact-icon">☎</span><span><strong>اتصل بنا</strong><small dir="ltr">050 782 2890</small></span></a>
+        <a class="contact-item" href="https://wa.me/966507822890" target="_blank" rel="noopener"><span class="contact-icon">◉</span><span><strong>واتساب</strong><small>للاستفسار والتنسيق</small></span></a>
+        <div class="contact-item"><span class="contact-icon">⌖</span><span><strong>العنوان</strong><small>XJHW+FP4، شارع الملك فيصل غرب، الجبيل 35518، السعودية</small></span></div>
+        <div class="contact-item"><span class="contact-icon">◷</span><span><strong>ساعات العمل</strong><small>بحسب بيانات Google المتاحة: يفتح الجمعة الساعة 9:00 صباحًا. يرجى الاتصال لتأكيد بقية الأوقات.</small></span></div>
+      </div>
+      <div class="map-card"><div><h3 style="margin:0 0 10px">موقع صالون التحدي</h3><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=XJHW%2BFP4%2C%20King%20Faisal%20W%2C%20Al%20Jubail%2035518" target="_blank" rel="noopener">افتح الموقع على خرائط Google ↗</a></div></div></div>
+    </div></section>
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> صالون التحدي | AlTahdi Barber Shop</span><span>صُمم بعناية ليعكس أناقة التحدي ✦</span></div></footer>
+  <a class="whatsapp" href="https://wa.me/966507822890" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">◉</a>
+  <script>
+    const toggle=document.getElementById('menuToggle');
+    const nav=document.getElementById('navLinks');
+    toggle.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>nav.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
